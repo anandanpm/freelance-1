@@ -1,13 +1,13 @@
 export const company = {
-  name: 'Veridian',
-  fullName: 'Veridian Infra Consultants',
-  tagline: 'Engineering Infrastructure, Advancing Nations',
+  name: 'Apex',
+  fullName: 'Apex Infra & Co.',
+  tagline: 'Engineering Strength Into Every Mile of Track',
   shortDescription:
-    'A multidisciplinary engineering and management consultancy delivering railways, transportation, urban infrastructure and energy projects across six continents.',
-  founded: '1965',
-  email: 'info@veridianinfra.example',
-  phone: '+91 11 4567 8900',
-  address: 'Veridian Tower, Plot 7, Infra District, New Delhi 110001, India',
+    'A specialised railway infrastructure contractor delivering bridge approach sleeper works, track renovation, brush cutting and new track & platform construction for Indian Railways.',
+  founded: '2026',
+  email: 'info@apexinfraco.com',
+  phone: '+91 94475 23391',
+  address: 'Floor 2, Township Road, Near S.P Office, Aluva, Ernakulam, Kerala 683101, India',
   social: {
     linkedin: '#',
     twitter: '#',
@@ -18,27 +18,27 @@ export const company = {
 
 export const valueProps = [
   {
-    title: 'Multidisciplinary Expertise',
+    title: 'Railway-Grade Precision',
     description:
-      'Engineers, planners and economists working across rail, roads, ports, airports and urban systems under one roof.',
+      'Every sleeper, rail and fastening is laid to RDSO specifications and Indian Railways’ exacting safety tolerances.',
     icon: 'Layers',
   },
   {
-    title: 'Global Delivery',
+    title: 'Pan-India Execution',
     description:
-      'Active project footprint across South Asia, Africa, Southeast Asia and the Middle East, delivered by local and international teams.',
+      'Mobile engineering crews executing track renewal, bridge approach and new-line works across multiple railway zones and divisions.',
     icon: 'Globe2',
   },
   {
-    title: 'End-to-End Lifecycle',
+    title: 'Block-Safe Delivery',
     description:
-      'From feasibility and design to construction supervision, commissioning and asset management — a single accountable partner.',
-    icon: 'Infinity',
+      'Rigorous traffic and power block planning ensures work is completed within sanctioned possession windows without compromising safety.',
+    icon: 'ShieldCheck',
   },
   {
-    title: 'Sustainable Engineering',
+    title: 'Built to Last',
     description:
-      'Climate-resilient design and low-carbon construction practices embedded into every project we deliver.',
-    icon: 'Leaf',
+      'Engineering practices focused on long track life, smooth ride quality and minimal maintenance cycles.',
+    icon: 'Infinity',
   },
 ]

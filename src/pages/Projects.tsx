@@ -24,26 +24,28 @@ export default function Projects() {
       <PageHero
         breadcrumb="Projects"
         eyebrow="Our Work"
-        title="Infrastructure projects delivered across the world"
-        description="Explore a selection of the rail, road, marine, urban and energy programmes Veridian has planned, designed and delivered."
-        image={images.electricianWorker}
+        title="Our first project is underway"
+        description="Apex Infra & Co. is a new railway contracting company. Here's the project we're currently executing."
+        image={images.railwayWorkersTrack}
       />
 
       <section className="bg-white py-24 sm:py-32">
         <Container>
-          <div className="flex flex-wrap gap-3">
-            {sectors.map((s) => (
-              <button
-                key={s}
-                onClick={() => setFilter(s)}
-                className={`rounded-full px-5 py-2.5 text-sm font-semibold transition-colors ${
-                  filter === s ? 'bg-navy-950 text-white' : 'bg-slate-100 text-navy-900/60 hover:bg-slate-200'
-                }`}
-              >
-                {s}
-              </button>
-            ))}
-          </div>
+          {sectors.length > 2 && (
+            <div className="flex flex-wrap gap-3">
+              {sectors.map((s) => (
+                <button
+                  key={s}
+                  onClick={() => setFilter(s)}
+                  className={`rounded-full px-5 py-2.5 text-sm font-semibold transition-colors ${
+                    filter === s ? 'bg-navy-950 text-white' : 'bg-slate-100 text-navy-900/60 hover:bg-slate-200'
+                  }`}
+                >
+                  {s}
+                </button>
+              ))}
+            </div>
+          )}
 
           <motion.div
             key={filter}

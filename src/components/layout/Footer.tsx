@@ -9,9 +9,7 @@ const quickLinks = [
   { label: 'About Us', to: '/about' },
   { label: 'Services', to: '/services' },
   { label: 'Projects', to: '/projects' },
-  { label: 'Industries', to: '/industries' },
-  { label: 'News & Updates', to: '/news' },
-  { label: 'Careers', to: '/careers' },
+  { label: 'Our Expertise', to: '/expertise' },
   { label: 'Contact Us', to: '/contact' },
 ]
 
@@ -23,15 +21,11 @@ export default function Footer() {
         <div className="grid gap-12 lg:grid-cols-[1.3fr_1fr_1fr_1.2fr]">
           <div>
             <Link to="/" className="flex items-center gap-3">
-              <span className="flex size-11 items-center justify-center rounded-xl bg-white/10">
-                <svg viewBox="0 0 64 64" className="size-6">
-                  <path d="M14 42 L28 18 L34 28 L44 14 L50 22 L36 44 L30 34 Z" fill="#f2a93c" />
-                </svg>
-              </span>
+              <img src="/brand/apex-emblem.png" alt="Apex Infra & Co." className="h-10 w-auto sm:h-11" />
               <span className="font-display text-lg font-bold">
-                Veridian
+                Apex
                 <span className="block text-[10px] font-semibold uppercase tracking-[0.2em] text-white/50">
-                  Infra Consultants
+                  Infra &amp; Co.
                 </span>
               </span>
             </Link>

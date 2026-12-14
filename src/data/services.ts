@@ -3,57 +3,48 @@ import { images } from './images'
 
 export const services: Service[] = [
   {
-    id: 'rail-transit',
-    title: 'Rail & Metro Transit',
-    summary: 'Planning, design and project management for railway and urban metro networks.',
+    id: 'bridge-approach-sleepers',
+    title: 'Bridge Approach Sleepers',
+    summary: 'Specialised sleeper-laying and transition works at bridge approaches for safe, stable track continuity.',
     description:
-      'We provide end-to-end consultancy for conventional rail, high-speed corridors and urban metro systems — covering alignment studies, rolling stock, signalling, electrification and station design.',
-    image: images.railFreightTrain,
-    icon: 'TrainFront',
-  },
-  {
-    id: 'highways-bridges',
-    title: 'Highways & Bridges',
-    summary: 'Expressway corridors, bridges and structural engineering at national scale.',
-    description:
-      'From greenfield expressway alignment to complex river-crossing bridges, our structural and transportation engineers deliver safe, durable and cost-optimised road infrastructure.',
-    image: images.aerialHighwayInterchange,
+      'We execute bridge approach sleeper works that manage the critical stiffness transition between ballasted track and rigid bridge decks — including composite and PSC sleeper laying, approach slab integration and load-distribution engineering to eliminate differential settlement and hanging sleepers.',
+    image: images.railwayBridgeTrack,
     icon: 'Milestone',
   },
   {
-    id: 'ports-marine',
-    title: 'Ports & Marine Infrastructure',
-    summary: 'Port master planning, marine structures and logistics infrastructure.',
+    id: 'track-renovation',
+    title: 'Track Renovation (Railway)',
+    summary: 'Complete renewal of ageing railway track — rails, sleepers, ballast and fittings restored to current standards.',
     description:
-      'We design and supervise port terminals, jetties, breakwaters and inland waterway systems that keep trade moving efficiently and safely.',
-    image: images.portContainerTerminal,
-    icon: 'Anchor',
+      'Our track renovation teams carry out full-scale renewal of worn railway track, including rail and sleeper replacement, ballast screening and deep renewal, fastening upgrades and track geometry correction — restoring ride quality and extending asset life within tight traffic block windows.',
+    image: images.railTrackConstruction,
+    icon: 'TrainFront',
   },
   {
-    id: 'urban-infrastructure',
-    title: 'Urban Infrastructure',
-    summary: 'Smart city planning, utilities and integrated urban mobility systems.',
+    id: 'brush-cutting',
+    title: 'Brush Cutting (Railway)',
+    summary: 'Vegetation and brush clearance along the track to keep the line clear and visible.',
     description:
-      'Our urban planners and infrastructure engineers design integrated mobility, water, and public realm systems that make cities more liveable and resilient.',
-    image: images.citySkylineDusk,
+      'We carry out scheduled brush cutting and vegetation clearance along railway tracks and embankments — clearing grass, shrubs and overgrowth that obstruct visibility, signal sighting and track access, keeping the right-of-way safe and compliant.',
+    image: images.railwayBrushCutting,
+    icon: 'Leaf',
+  },
+  {
+    id: 'new-track-platform',
+    title: 'New Track & Platform (Railway)',
+    summary: 'Construction of new railway lines and passenger platforms, from formation to final commissioning.',
+    description:
+      'We deliver greenfield track-laying and new platform construction — earthwork and formation, ballast and sleeper laying, rail welding and fastening, plus platform civil works and passenger amenities — handed over ready for commissioning and traffic.',
+    image: images.railwayPlatformConstruction,
     icon: 'Building2',
   },
   {
-    id: 'power-energy',
-    title: 'Power & Energy',
-    summary: 'Transmission networks, renewable integration and energy infrastructure.',
+    id: 'pway-maintenance',
+    title: 'Permanent Way (P-Way) Maintenance',
+    summary: 'Routine and periodic maintenance of track infrastructure to sustain safety, geometry and ride quality.',
     description:
-      'We support utilities and governments in planning and executing transmission corridors, substations and renewable energy integration programmes.',
-    image: images.transmissionTowersSunset,
-    icon: 'Zap',
-  },
-  {
-    id: 'project-management',
-    title: 'Project Management Consultancy',
-    summary: 'Independent PMC services ensuring schedule, cost and quality control.',
-    description:
-      'Our project management teams provide owner’s engineer and PMC services — contract administration, quality assurance and schedule control for complex capital programmes.',
-    image: images.officeTownHall,
-    icon: 'ClipboardCheck',
+      'We carry out routine and periodic Permanent Way maintenance — track inspection, patrolling, packing and tamping, rail and sleeper spot renewals, fastening and fittings upkeep, ballast top-up and track geometry correction — keeping the line within safe operating tolerances between major renewals.',
+    image: images.railwayWorkersTrack,
+    icon: 'Wrench',
   },
 ]

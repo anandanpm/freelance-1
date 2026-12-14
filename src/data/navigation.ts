@@ -2,25 +2,16 @@ import type { NavItem } from '@/types'
 
 export const navigation: NavItem[] = [
   { label: 'Home', to: '/' },
-  {
-    label: 'About Us',
-    to: '/about',
-    children: [
-      { label: 'Who We Are', to: '/about', description: 'Our history, mission and leadership' },
-      { label: 'Careers', to: '/careers', description: 'Build your career with Veridian' },
-    ],
-  },
+  { label: 'About Us', to: '/about' },
   {
     label: 'Services',
     to: '/services',
     children: [
-      { label: 'All Services', to: '/services', description: 'Full consultancy service portfolio' },
-      { label: 'Industries We Serve', to: '/industries', description: 'Sectors we bring expertise to' },
+      { label: 'All Services', to: '/services', description: 'Our full railway works portfolio' },
+      { label: 'Our Expertise', to: '/expertise', description: 'Specialised railway work areas' },
     ],
   },
   { label: 'Projects', to: '/projects' },
-  { label: 'Industries', to: '/industries' },
-  { label: 'News & Updates', to: '/news' },
-  { label: 'Careers', to: '/careers' },
+  { label: 'Our Expertise', to: '/expertise' },
   { label: 'Contact', to: '/contact' },
 ]

@@ -15,9 +15,9 @@ export default function Services() {
       <PageHero
         breadcrumb="Services"
         eyebrow="What We Do"
-        title="Consultancy services across the full project lifecycle"
-        description="From feasibility and design to construction supervision and commissioning, Veridian delivers every stage of complex infrastructure programmes."
-        image={images.constructionSiteAerial}
+        title="Railway construction services, built to run safely for years"
+        description="From bridge approach sleeper works to full track renovation, brush cutting and new line & platform construction, Apex Infra & Co. delivers every stage of the job on site."
+        image={images.railTrackConstruction}
       />
 
       <section className="bg-white py-24 sm:py-32">

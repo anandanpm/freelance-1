@@ -30,6 +30,7 @@ export interface Project {
   image: string
   stats: { label: string; value: string }[]
   featured?: boolean
+  workItems?: { no: number; work: string; quantity: string }[]
 }
 
 export interface Industry {
@@ -41,49 +42,10 @@ export interface Industry {
   points: string[]
 }
 
-export interface NewsItem {
-  id: string
-  title: string
-  date: string
-  category: string
-  excerpt: string
-  image: string
-}
-
 export interface Stat {
   label: string
   value: number
   suffix?: string
-}
-
-export interface JobOpening {
-  id: string
-  title: string
-  department: string
-  location: string
-  type: string
-  experience: string
-}
-
-export interface TeamMember {
-  id: string
-  name: string
-  role: string
-  image: string
-  bio: string
-}
-
-export interface Testimonial {
-  id: string
-  quote: string
-  name: string
-  role: string
-}
-
-export interface ValueItem {
-  title: string
-  description: string
-  icon: string
 }
 
 export interface OfficeLocation {
