@@ -14,12 +14,12 @@ export default function IndustriesGrid() {
       <Container>
         <SectionHeading
           light
-          eyebrow="Industries We Serve"
-          title="Sector expertise across the infrastructure spectrum"
-          description="Deep domain knowledge built across six decades, serving governments, developers and operators worldwide."
+          eyebrow="Our Expertise"
+          title="Specialised capability across every stage of track work"
+          description="Hands-on capability across sleeper, track and platform works, built by an experienced core team of engineers and site staff."
           action={
-            <Button to="/industries" variant="outline-light">
-              All Industries
+            <Button to="/expertise" variant="outline-light">
+              All Expertise
             </Button>
           }
         />
@@ -36,7 +36,7 @@ export default function IndustriesGrid() {
             return (
               <motion.div key={ind.id} variants={fadeUp}>
                 <Link
-                  to="/industries"
+                  to="/expertise"
                   className="group relative flex aspect-[3/4] flex-col justify-end overflow-hidden rounded-2xl"
                 >
                   <PhotoImage

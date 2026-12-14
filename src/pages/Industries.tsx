@@ -13,11 +13,11 @@ export default function Industries() {
   return (
     <>
       <PageHero
-        breadcrumb="Industries"
-        eyebrow="Sectors We Serve"
-        title="Domain expertise across the infrastructure spectrum"
-        description="Six decades of specialised, sector-specific engineering knowledge serving governments, developers and operators."
-        image={images.citySkylineDusk}
+        breadcrumb="Our Expertise"
+        eyebrow="What We Specialise In"
+        title="Deep, hands-on expertise across every stage of track work"
+        description="A core team of expert engineers, supervisors and site staff, built for hands-on work on Indian Railways track, bridge and platform projects."
+        image={images.railTrackAerial}
       />
 
       <section className="bg-white py-24 sm:py-32">
@@ -68,7 +68,7 @@ export default function Industries() {
 
           <div className="mt-20 flex flex-col items-center gap-6 rounded-[1.75rem] bg-navy-950 p-12 text-center">
             <h2 className="text-balance text-2xl font-bold text-white sm:text-3xl">
-              Don&apos;t see your sector listed? We likely have experience there too.
+              Have a track, bridge or platform requirement not listed here? Talk to us.
             </h2>
             <Button to="/contact">Talk to Our Experts</Button>
           </div>

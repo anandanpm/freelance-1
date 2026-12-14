@@ -15,8 +15,8 @@ export default function ServicesGrid() {
       <Container>
         <SectionHeading
           eyebrow="What We Do"
-          title="Full-lifecycle consultancy across every mode of infrastructure"
-          description="From early-stage feasibility through to construction supervision and asset management, our specialists deliver every stage of the project lifecycle."
+          title="Specialised railway construction, delivered end to end"
+          description="From bridge approach sleepers to full track renovation and new line & platform construction, our crews deliver every stage of railway infrastructure work."
           action={
             <Button to="/services" variant="secondary">
               All Services

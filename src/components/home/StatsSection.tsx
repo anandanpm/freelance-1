@@ -16,7 +16,7 @@ export default function StatsSection() {
         transition={{ duration: 1.5 }}
         className="absolute inset-0"
       >
-        <PhotoImage src={images.constructionSiteAerial} seed="stats-bg" alt="" className="h-full w-full object-cover opacity-20" />
+        <PhotoImage src={images.railTrackAerial} seed="stats-bg" alt="" className="h-full w-full object-cover opacity-20" />
       </motion.div>
       <div className="absolute inset-0 bg-gradient-to-b from-navy-950 via-navy-950/95 to-navy-950" />
 
@@ -26,7 +26,7 @@ export default function StatsSection() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, amount: 0.3 }}
-          className="grid grid-cols-2 gap-10 divide-navy-700 lg:grid-cols-4 lg:divide-x"
+          className="grid grid-cols-1 gap-10 divide-navy-700 sm:grid-cols-3 sm:divide-x"
         >
           {stats.map((stat) => (
             <motion.div key={stat.label} variants={fadeUp} className="text-center lg:px-6">

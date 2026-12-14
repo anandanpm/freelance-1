@@ -74,6 +74,36 @@ export default function ProjectDetail() {
         </Container>
       </section>
 
+      {project.workItems && project.workItems.length > 0 && (
+        <section className="bg-slate-50 py-24">
+          <Container>
+            <Reveal variants={fadeUp}>
+              <h2 className="text-2xl font-bold text-navy-950">Scope of Work</h2>
+              <div className="mt-8 overflow-x-auto rounded-2xl bg-white ring-1 ring-navy-900/5">
+                <table className="w-full min-w-[640px] text-left text-sm">
+                  <thead>
+                    <tr className="border-b border-navy-900/10 text-xs font-semibold uppercase tracking-[0.1em] text-navy-900/50">
+                      <th className="px-6 py-4">No.</th>
+                      <th className="px-6 py-4">Work</th>
+                      <th className="px-6 py-4">Quantity</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {project.workItems.map((item) => (
+                      <tr key={item.no} className="border-b border-navy-900/5 last:border-0">
+                        <td className="px-6 py-4 align-top text-navy-900/60">{item.no}</td>
+                        <td className="px-6 py-4 align-top text-navy-900/80">{item.work}</td>
+                        <td className="px-6 py-4 align-top font-semibold text-navy-950">{item.quantity}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </Reveal>
+          </Container>
+        </section>
+      )}
+
       {related.length > 0 && (
         <section className="bg-slate-50 py-24">
           <Container>

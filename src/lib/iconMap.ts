@@ -14,6 +14,7 @@ import {
   Users,
   TrendingUp,
   ShieldCheck,
+  Wrench,
   type LucideIcon,
 } from 'lucide-react'
 
@@ -33,4 +34,5 @@ export const iconMap: Record<string, LucideIcon> = {
   Users,
   TrendingUp,
   ShieldCheck,
+  Wrench,
 }

@@ -22,7 +22,7 @@ export default function AnimatedCounter({
   useEffect(() => {
     return spring.on('change', (latest) => {
       if (ref.current) {
-        ref.current.textContent = Math.round(latest).toLocaleString('en-IN') + suffix
+        ref.current.textContent = Math.round(latest) + suffix
       }
     })
   }, [spring, suffix])

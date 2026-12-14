@@ -49,22 +49,18 @@ export default function Navbar() {
             <span>{company.email}</span>
           </div>
           <div className={`transition-colors ${solid ? 'text-navy-900/60' : 'text-white/70'}`}>
-            Engineering Infrastructure, Advancing Nations
+            Engineering Strength Into Every Mile of Track
           </div>
         </Container>
       </div>
 
       <Container className="flex items-center justify-between py-4">
         <Link to="/" className="flex items-center gap-3">
-          <span className="flex size-11 items-center justify-center rounded-xl bg-navy-900">
-            <svg viewBox="0 0 64 64" className="size-6">
-              <path d="M14 42 L28 18 L34 28 L44 14 L50 22 L36 44 L30 34 Z" fill="#f2a93c" />
-            </svg>
-          </span>
+          <img src="/brand/apex-emblem.png" alt="Apex Infra & Co." className="h-10 w-auto sm:h-11" />
           <span className={`font-display text-lg font-bold leading-tight transition-colors ${solid ? 'text-navy-950' : 'text-white'}`}>
-            Veridian
+            Apex
             <span className={`block text-[10px] font-semibold uppercase tracking-[0.2em] ${solid ? 'text-navy-900/50' : 'text-white/60'}`}>
-              Infra Consultants
+              Infra &amp; Co.
             </span>
           </span>
         </Link>

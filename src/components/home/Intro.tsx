@@ -17,9 +17,9 @@ export default function Intro() {
           <Reveal variants={fadeUp} className="relative">
             <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem]">
               <PhotoImage
-                src={images.lookingUpSkyscrapers}
+                src={images.railwayWorkersTrack}
                 seed="intro-building"
-                alt="Modern infrastructure building"
+                alt="Railway workers on track"
                 className="h-full w-full object-cover"
               />
             </div>
@@ -30,9 +30,9 @@ export default function Intro() {
               transition={{ duration: 0.6, delay: 0.3 }}
               className="absolute -bottom-8 -right-6 w-52 rounded-2xl bg-navy-950 p-6 text-white shadow-2xl sm:-right-10 sm:w-60"
             >
-              <p className="font-display text-3xl font-bold text-gold-400">59+</p>
+              <p className="font-display text-3xl font-bold text-gold-400">80%</p>
               <p className="mt-1 text-xs leading-relaxed text-white/60">
-                Years delivering engineering excellence worldwide
+                Complete on our first project in Kerala
               </p>
             </motion.div>
           </Reveal>
@@ -40,8 +40,8 @@ export default function Intro() {
           <div>
             <SectionHeading
               eyebrow="Who We Are"
-              title="A trusted engineering partner for nation-scale infrastructure"
-              description="For nearly six decades, Veridian has planned, designed and delivered the infrastructure that moves people, goods and energy — combining deep technical expertise with disciplined project execution."
+              title="A trusted contracting partner for Indian Railways"
+              description="Apex Infra & Co. executes bridge approach sleeper works, track renovation, brush cutting and new track & platform construction — combining hands-on field expertise with disciplined, safety-first execution."
             />
 
             <motion.div
