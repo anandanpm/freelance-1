@@ -3,7 +3,7 @@ export const company = {
   fullName: 'Apex Infra & Co.',
   tagline: 'Engineering Strength Into Every Mile of Track',
   shortDescription:
-    'A specialised railway infrastructure contractor delivering bridge approach sleeper works, track renovation, brush cutting and new track & platform construction for Indian Railways.',
+    'A specialised railway infrastructure firm delivering bridge approach sleeper works, track renovation, Permanent Way (P-Way) Maintenance, new track & platform construction and brush cutting for Indian Railways.',
   founded: '2026',
   email: 'info@apexinfraco.com',
   phone: '+91 94475 23391',

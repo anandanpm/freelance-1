@@ -23,18 +23,6 @@ export default function Intro() {
                 className="h-full w-full object-cover"
               />
             </div>
-            <motion.div
-              initial={{ opacity: 0, y: 24 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6, delay: 0.3 }}
-              className="absolute -bottom-8 -right-6 w-52 rounded-2xl bg-navy-950 p-6 text-white shadow-2xl sm:-right-10 sm:w-60"
-            >
-              <p className="font-display text-3xl font-bold text-gold-400">80%</p>
-              <p className="mt-1 text-xs leading-relaxed text-white/60">
-                Complete on our first project in Kerala
-              </p>
-            </motion.div>
           </Reveal>
 
           <div>

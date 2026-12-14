@@ -28,7 +28,7 @@ export default function ProjectsShowcase() {
           }
         />
 
-        <div className="mt-14 grid gap-4 overflow-hidden rounded-[1.75rem] ring-1 ring-navy-900/10 lg:grid-cols-[1.4fr_1fr]">
+        <div className="mt-14 overflow-hidden rounded-[1.75rem] ring-1 ring-navy-900/10">
           <div className="relative h-[430px] sm:h-[460px] lg:h-[520px]">
             <AnimatePresence mode="wait">
               <motion.div
@@ -69,7 +69,7 @@ export default function ProjectsShowcase() {
             </div>
           </div>
 
-          {featured.length > 1 ? (
+          {featured.length > 1 && (
             <div className="flex flex-col divide-y divide-navy-900/10 bg-slate-50">
               {featured.map((p, i) => (
                 <button
@@ -97,17 +97,6 @@ export default function ProjectsShowcase() {
                   />
                 </button>
               ))}
-            </div>
-          ) : (
-            <div className="flex flex-col gap-5 bg-slate-50 p-6">
-              <h4 className="text-sm font-semibold uppercase tracking-[0.14em] text-navy-900/50">Project Snapshot</h4>
-              {project.stats.map((s) => (
-                <div key={s.label} className="flex items-center justify-between border-b border-navy-900/10 pb-4 last:border-0">
-                  <span className="text-sm text-navy-900/60">{s.label}</span>
-                  <span className="font-display text-base font-bold text-navy-950">{s.value}</span>
-                </div>
-              ))}
-              <p className="text-sm leading-relaxed text-navy-900/60">{project.summary}</p>
             </div>
           )}
         </div>

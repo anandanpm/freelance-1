@@ -16,7 +16,7 @@ export default function Services() {
         breadcrumb="Services"
         eyebrow="What We Do"
         title="Railway construction services, built to run safely for years"
-        description="From bridge approach sleeper works to full track renovation, brush cutting and new line & platform construction, Apex Infra & Co. delivers every stage of the job on site."
+        description="From bridge approach sleeper works to full track renovation, Permanent Way (P-Way) Maintenance, new line & platform construction and brush cutting, Apex Infra & Co. delivers every stage of the job on site."
         image={images.railTrackConstruction}
       />
 

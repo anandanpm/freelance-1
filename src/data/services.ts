@@ -21,15 +21,6 @@ export const services: Service[] = [
     icon: 'TrainFront',
   },
   {
-    id: 'brush-cutting',
-    title: 'Brush Cutting (Railway)',
-    summary: 'Vegetation and brush clearance along the track to keep the line clear and visible.',
-    description:
-      'We carry out scheduled brush cutting and vegetation clearance along railway tracks and embankments — clearing grass, shrubs and overgrowth that obstruct visibility, signal sighting and track access, keeping the right-of-way safe and compliant.',
-    image: images.railwayBrushCutting,
-    icon: 'Leaf',
-  },
-  {
     id: 'new-track-platform',
     title: 'New Track & Platform (Railway)',
     summary: 'Construction of new railway lines and passenger platforms, from formation to final commissioning.',
@@ -46,5 +37,14 @@ export const services: Service[] = [
       'We carry out routine and periodic Permanent Way maintenance — track inspection, patrolling, packing and tamping, rail and sleeper spot renewals, fastening and fittings upkeep, ballast top-up and track geometry correction — keeping the line within safe operating tolerances between major renewals.',
     image: images.railwayWorkersTrack,
     icon: 'Wrench',
+  },
+  {
+    id: 'brush-cutting',
+    title: 'Brush Cutting (Railway)',
+    summary: 'Vegetation and brush clearance along the track to keep the line clear and visible.',
+    description:
+      'We carry out scheduled brush cutting and vegetation clearance along railway tracks and embankments — clearing grass, shrubs and overgrowth that obstruct visibility, signal sighting and track access, keeping the right-of-way safe and compliant.',
+    image: images.railwayBrushCutting,
+    icon: 'Leaf',
   },
 ]
