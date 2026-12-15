@@ -29,7 +29,10 @@ export default function Footer() {
                 </span>
               </span>
             </Link>
-            <p className="mt-6 max-w-sm text-sm leading-relaxed text-white/60">{company.shortDescription}</p>
+            <p className="mt-6 max-w-sm text-sm leading-relaxed text-white/60">
+              Trusted specialists in railway track works and platform infrastructure, engineered for safety,
+              precision, and durability.
+            </p>
             <div className="mt-7 flex gap-3">
               {[LinkedInIcon, XIcon, YouTubeIcon, FacebookIcon].map((Icon, i) => (
                 <a
@@ -75,15 +78,26 @@ export default function Footer() {
             <ul className="mt-5 flex flex-col gap-4 text-sm text-white/75">
               <li className="flex gap-3">
                 <MapPin className="mt-0.5 size-4 shrink-0 text-gold-400" />
-                {company.address}
+                <a
+                  href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(company.address)}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="transition-colors hover:text-gold-400"
+                >
+                  {company.address}
+                </a>
               </li>
               <li className="flex gap-3">
                 <Phone className="size-4 shrink-0 text-gold-400" />
-                {company.phone}
+                <a href={`tel:${company.phone.replace(/[^+\d]/g, '')}`} className="transition-colors hover:text-gold-400">
+                  {company.phone}
+                </a>
               </li>
               <li className="flex gap-3">
                 <Mail className="size-4 shrink-0 text-gold-400" />
-                {company.email}
+                <a href={`mailto:${company.email}`} className="transition-colors hover:text-gold-400">
+                  {company.email}
+                </a>
               </li>
             </ul>
           </div>

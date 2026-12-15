@@ -1,16 +1,18 @@
+import { useState } from 'react'
 import { Link, Navigate, useParams } from 'react-router-dom'
-import { motion } from 'framer-motion'
-import { MapPin, CalendarDays, ArrowLeft } from 'lucide-react'
+import { motion, AnimatePresence } from 'framer-motion'
+import { MapPin, CalendarDays, ArrowLeft, ChevronDown } from 'lucide-react'
 import Container from '@/components/ui/Container'
-import Button from '@/components/ui/Button'
 import PhotoImage from '@/components/ui/PhotoImage'
 import Reveal from '@/components/ui/Reveal'
 import { projects } from '@/data/projects'
+import { images } from '@/data/images'
 import { fadeUp } from '@/lib/motion'
 
 export default function ProjectDetail() {
   const { id } = useParams()
   const project = projects.find((p) => p.id === id)
+  const [scopeOpen, setScopeOpen] = useState(false)
 
   if (!project) return <Navigate to="/projects" replace />
 
@@ -50,6 +52,24 @@ export default function ProjectDetail() {
             <Reveal variants={fadeUp}>
               <h2 className="text-2xl font-bold text-navy-950">Project Overview</h2>
               <p className="mt-5 text-lg leading-relaxed text-navy-900/65">{project.description}</p>
+              <div className="mt-8 grid gap-5 sm:grid-cols-2">
+                <div className="h-48 overflow-hidden rounded-2xl sm:h-56 lg:h-64">
+                  <PhotoImage
+                    src={images.railwaySleepersClose}
+                    seed={`${project.id}-overview-1`}
+                    alt={project.title}
+                    className="h-full w-full object-cover"
+                  />
+                </div>
+                <div className="h-48 overflow-hidden rounded-2xl sm:h-56 lg:h-64">
+                  <PhotoImage
+                    src={images.railwayWorkersTrack}
+                    seed={`${project.id}-overview-2`}
+                    alt={project.title}
+                    className="h-full w-full object-cover"
+                  />
+                </div>
+              </div>
             </Reveal>
 
             <Reveal variants={fadeUp} delay={0.1}>
@@ -63,11 +83,6 @@ export default function ProjectDetail() {
                     </div>
                   ))}
                 </div>
-                <div className="mt-8">
-                  <Button to="/contact" className="w-full justify-center">
-                    Discuss a Similar Project
-                  </Button>
-                </div>
               </div>
             </Reveal>
           </div>
@@ -78,27 +93,65 @@ export default function ProjectDetail() {
         <section className="bg-slate-50 py-24">
           <Container>
             <Reveal variants={fadeUp}>
-              <h2 className="text-2xl font-bold text-navy-950">Scope of Work</h2>
-              <div className="mt-8 overflow-x-auto rounded-2xl bg-white ring-1 ring-navy-900/5">
-                <table className="w-full min-w-[640px] text-left text-sm">
-                  <thead>
-                    <tr className="border-b border-navy-900/10 text-xs font-semibold uppercase tracking-[0.1em] text-navy-900/50">
-                      <th className="px-6 py-4">No.</th>
-                      <th className="px-6 py-4">Work</th>
-                      <th className="px-6 py-4">Quantity</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {project.workItems.map((item) => (
-                      <tr key={item.no} className="border-b border-navy-900/5 last:border-0">
-                        <td className="px-6 py-4 align-top text-navy-900/60">{item.no}</td>
-                        <td className="px-6 py-4 align-top text-navy-900/80">{item.work}</td>
-                        <td className="px-6 py-4 align-top font-semibold text-navy-950">{item.quantity}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
+              <button
+                type="button"
+                onClick={() => setScopeOpen((open) => !open)}
+                className="flex w-full items-center justify-between gap-4 rounded-2xl bg-white px-6 py-5 text-left ring-1 ring-navy-900/5 transition-colors hover:ring-gold-500/40 sm:px-8 sm:py-6"
+                aria-expanded={scopeOpen}
+              >
+                <span>
+                  <span className="block text-2xl font-bold text-navy-950">Scope of Work</span>
+                  <span className="mt-1 block text-sm text-navy-900/50">
+                    {scopeOpen ? 'Click to hide the detailed work breakdown' : `View the ${project.workItems.length}-item work breakdown`}
+                  </span>
+                </span>
+                <motion.span
+                  animate={{ rotate: scopeOpen ? 180 : 0 }}
+                  transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
+                  className="flex size-10 shrink-0 items-center justify-center rounded-full bg-navy-900/5 text-navy-900"
+                >
+                  <ChevronDown className="size-5" />
+                </motion.span>
+              </button>
+
+              <AnimatePresence initial={false}>
+                {scopeOpen && (
+                  <motion.div
+                    initial={{ height: 0, opacity: 0 }}
+                    animate={{ height: 'auto', opacity: 1 }}
+                    exit={{ height: 0, opacity: 0 }}
+                    transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
+                    className="overflow-hidden"
+                  >
+                    <div className="mt-6 overflow-x-auto rounded-2xl bg-white ring-1 ring-navy-900/5">
+                      <table className="w-full min-w-[640px] text-left text-sm">
+                        <thead>
+                          <tr className="border-b border-navy-900/10 text-xs font-semibold uppercase tracking-[0.1em] text-navy-900/50">
+                            <th className="px-6 py-4">No.</th>
+                            <th className="px-6 py-4">Work</th>
+                            <th className="px-6 py-4">Quantity</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {project.workItems.map((item, index) => (
+                            <motion.tr
+                              key={item.no}
+                              initial={{ opacity: 0, y: 8 }}
+                              animate={{ opacity: 1, y: 0 }}
+                              transition={{ duration: 0.3, delay: index * 0.03 }}
+                              className="border-b border-navy-900/5 last:border-0"
+                            >
+                              <td className="px-6 py-4 align-top text-navy-900/60">{item.no}</td>
+                              <td className="px-6 py-4 align-top text-navy-900/80">{item.work}</td>
+                              <td className="px-6 py-4 align-top font-semibold text-navy-950">{item.quantity}</td>
+                            </motion.tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  </motion.div>
+                )}
+              </AnimatePresence>
             </Reveal>
           </Container>
         </section>

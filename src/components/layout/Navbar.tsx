@@ -43,10 +43,15 @@ export default function Navbar() {
       <div className={`border-b transition-colors duration-500 ${solid ? 'border-transparent' : 'border-white/15'}`}>
         <Container className="hidden items-center justify-between py-2 text-xs lg:flex">
           <div className={`flex items-center gap-6 transition-colors ${solid ? 'text-navy-900/60' : 'text-white/70'}`}>
-            <span className="inline-flex items-center gap-1.5">
+            <a
+              href={`tel:${company.phone.replace(/[^+\d]/g, '')}`}
+              className="inline-flex items-center gap-1.5 transition-colors hover:text-gold-500"
+            >
               <Phone className="size-3" /> {company.phone}
-            </span>
-            <span>{company.email}</span>
+            </a>
+            <a href={`mailto:${company.email}`} className="transition-colors hover:text-gold-500">
+              {company.email}
+            </a>
           </div>
           <div className={`transition-colors ${solid ? 'text-navy-900/60' : 'text-white/70'}`}>
             Engineering Strength Into Every Mile of Track

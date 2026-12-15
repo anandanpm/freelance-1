@@ -47,7 +47,7 @@ export default function About() {
                 infrastructure through commitment, expertise, and excellence in execution.
               </p>
               <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2">
-                {stats.filter((s) => s.label !== 'Current Project Completion').map((s) => (
+                {stats.map((s) => (
                   <div key={s.label}>
                     <p className="font-display text-2xl font-bold text-navy-950 sm:text-3xl">
                       <AnimatedCounter value={s.value} suffix={s.suffix ?? ''} />

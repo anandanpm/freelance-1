@@ -16,7 +16,7 @@ export default function Industries() {
         breadcrumb="Our Expertise"
         eyebrow="What We Specialise In"
         title="Deep, hands-on expertise across every stage of track work"
-        description="A core team of expert engineers, supervisors and site staff, built for hands-on work on Indian Railways track, bridge and platform projects."
+        description="A core team of expert engineers, supervisors and skilled employees, built for hands-on work on Indian Railways track, bridge and platform projects."
         image={images.railTrackAerial}
       />
 

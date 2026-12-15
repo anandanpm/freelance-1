@@ -72,12 +72,12 @@ export default function Hero() {
           animate="visible"
           className="max-w-3xl"
         >
-          <motion.span
-            variants={fadeUp}
-            className="inline-flex items-center gap-2 rounded-full border border-gold-400/30 bg-gold-400/10 px-5 py-2 text-xs font-semibold uppercase tracking-[0.18em] text-gold-400"
-          >
-            Bridges &middot; Track Renovation &middot; New Track &amp; Platforms
-          </motion.span>
+          <motion.div variants={fadeUp} className="flex items-center gap-3">
+            <span className="h-px w-10 bg-gold-400" />
+            <span className="text-xs font-semibold uppercase tracking-[0.3em] text-gold-400">
+              Railway Infrastructure Firm
+            </span>
+          </motion.div>
 
           <motion.h1
             variants={fadeUp}

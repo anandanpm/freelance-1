@@ -26,7 +26,7 @@ export default function StatsSection() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, amount: 0.3 }}
-          className="grid grid-cols-1 gap-10 divide-navy-700 sm:grid-cols-3 sm:divide-x"
+          className="grid grid-cols-1 gap-10 divide-navy-700 sm:grid-cols-2 sm:divide-x"
         >
           {stats.map((stat) => (
             <motion.div key={stat.label} variants={fadeUp} className="text-center lg:px-6">
