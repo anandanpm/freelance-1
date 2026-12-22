@@ -8,10 +8,16 @@ import Button from '@/components/ui/Button'
 import { industries } from '@/data/industries'
 import { images } from '@/data/images'
 import { staggerContainer, fadeUp } from '@/lib/motion'
+import Seo from '@/components/shared/Seo'
 
 export default function Industries() {
   return (
     <>
+      <Seo
+        title="Our Expertise"
+        description="Apex Infra & Co.'s core expertise spans bridge approach sleeper works, track renovation, Permanent Way maintenance and new track & platform construction for Indian Railways."
+        path="/expertise"
+      />
       <PageHero
         breadcrumb="Our Expertise"
         eyebrow="What We Specialise In"

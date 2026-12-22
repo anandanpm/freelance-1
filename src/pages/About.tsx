@@ -10,10 +10,16 @@ import { company, valueProps } from '@/data/company'
 import { stats } from '@/data/stats'
 import { staggerContainer, fadeUp } from '@/lib/motion'
 import { iconMap } from '@/lib/iconMap'
+import Seo from '@/components/shared/Seo'
 
 export default function About() {
   return (
     <>
+      <Seo
+        title="About Us"
+        description="Apex Infra & Co. is a railway infrastructure firm founded by experienced engineers, delivering safe, reliable and durable track, bridge and platform works for Indian Railways."
+        path="/about"
+      />
       <PageHero
         breadcrumb="About Us"
         eyebrow="Our Story"

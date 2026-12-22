@@ -6,6 +6,7 @@ import SectionHeading from '@/components/ui/SectionHeading'
 import { offices } from '@/data/team'
 import { images } from '@/data/images'
 import { staggerContainer, fadeUp } from '@/lib/motion'
+import Seo from '@/components/shared/Seo'
 
 const typeLabel: Record<string, string> = {
   headquarters: 'Headquarters',
@@ -16,6 +17,11 @@ const typeLabel: Record<string, string> = {
 export default function Contact() {
   return (
     <>
+      <Seo
+        title="Contact Us"
+        description="Get in touch with Apex Infra & Co. for railway infrastructure projects — bridge approach sleeper works, track renovation and new track & platform construction."
+        path="/contact"
+      />
       <PageHero
         breadcrumb="Contact"
         eyebrow="Get in Touch"
