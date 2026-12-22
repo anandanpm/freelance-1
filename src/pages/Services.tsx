@@ -8,10 +8,16 @@ import Reveal from '@/components/ui/Reveal'
 import { services } from '@/data/services'
 import { images } from '@/data/images'
 import { slideInLeft, slideInRight } from '@/lib/motion'
+import Seo from '@/components/shared/Seo'
 
 export default function Services() {
   return (
     <>
+      <Seo
+        title="Railway Construction Services"
+        description="Bridge approach sleeper works, track renovation, Permanent Way (P-Way) Maintenance, new track & platform construction and brush cutting — railway construction services from Apex Infra & Co."
+        path="/services"
+      />
       <PageHero
         breadcrumb="Services"
         eyebrow="What We Do"

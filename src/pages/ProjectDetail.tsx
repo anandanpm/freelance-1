@@ -8,6 +8,7 @@ import Reveal from '@/components/ui/Reveal'
 import { projects } from '@/data/projects'
 import { images } from '@/data/images'
 import { fadeUp } from '@/lib/motion'
+import Seo from '@/components/shared/Seo'
 
 export default function ProjectDetail() {
   const { id } = useParams()
@@ -17,9 +18,13 @@ export default function ProjectDetail() {
   if (!project) return <Navigate to="/projects" replace />
 
   const related = projects.filter((p) => p.id !== project.id && p.sector === project.sector).slice(0, 3)
+  const seo = (
+    <Seo title={project.title} description={project.summary} path={`/projects/${project.id}`} image={project.image} />
+  )
 
   return (
     <>
+      {seo}
       <section className="relative flex min-h-[60vh] items-end overflow-hidden bg-navy-950 pb-16 pt-44">
         <div className="absolute inset-0">
           <PhotoImage src={project.image} seed={project.id} alt={project.title} className="h-full w-full object-cover opacity-50" />

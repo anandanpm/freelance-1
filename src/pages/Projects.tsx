@@ -8,6 +8,7 @@ import PhotoImage from '@/components/ui/PhotoImage'
 import { projects } from '@/data/projects'
 import { images } from '@/data/images'
 import { staggerContainer, fadeUp } from '@/lib/motion'
+import Seo from '@/components/shared/Seo'
 
 const sectors = ['All Sectors', ...Array.from(new Set(projects.map((p) => p.sector)))]
 
@@ -21,6 +22,11 @@ export default function Projects() {
 
   return (
     <>
+      <Seo
+        title="Our Projects"
+        description="Explore railway infrastructure projects delivered by Apex Infra & Co., including bridge approach sleeper works, track renovation and new line construction across Indian Railways."
+        path="/projects"
+      />
       <PageHero
         breadcrumb="Projects"
         eyebrow="Our Work"
