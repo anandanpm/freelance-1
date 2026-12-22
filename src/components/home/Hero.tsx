@@ -58,7 +58,7 @@ export default function Hero() {
         </video>
         <div className="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-950/75 to-navy-950/40" />
         <div className="absolute inset-0 bg-gradient-to-r from-navy-950/90 via-navy-950/40 to-transparent" />
-        <p className="absolute bottom-2 right-3 z-10 text-[10px] text-white/35">
+        <p className="absolute bottom-1.5 right-3 z-10 text-[8px] leading-none text-white/20">
           Vande Bharat Express footage: Saiphani02 / Wikimedia Commons, CC BY-SA 4.0
         </p>
       </motion.div>
